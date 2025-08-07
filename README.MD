@@ -1,81 +1,85 @@
-<div align="center">
+# 🏎 Formula1 API
 
-  <img src="./.github/assets/blue-saiyan-bg.png" alt="Logo" height="200">
-  <h1 align="center"><strong>NODE BOILERPLATE - BLUE EDITION</strong></h1>
-  <p align="center">
-	  Don't start a new Node project from zero!<br> Use this simple <b>Nodejs</b> boilerplate with pre-configured <b>Typescript</b> in a modern way.
-  </p>
+API REST em TypeScript construída com **Fastify**, que fornece informações sobre equipes (*teams*) e pilotos (*drivers*) da Fórmula 1. Projeto simples, modular e escalável.
 
-</div>
+---
 
-<br />
+## 🚀 Tecnologias Utilizadas
 
-  <!-- Badges -->
-<div align="center">
-  
-  [![TypeScript version][ts-badge]][typescript-5-4]
-  [![Node.js version][nodejs-badge]][nodejs]
+- [Node.js](https://nodejs.org/)
+- [Fastify](https://www.fastify.dev/)
+- [TypeScript](https://www.typescriptlang.org/)
+- [dotenv](https://github.com/motdotla/dotenv)
+- [@fastify/cors](https://github.com/fastify/fastify-cors)
 
-</div>
+---
 
-# 🚀 Technologies
+## ⚙️ Como Executar o Projeto
 
-This code source was developed with the following items:
-
-### 📦 Dependencies
-
-- [typescript][typescript-npm] - Superset for application scale JavaScript development
-- [tsx][tsx-npm] - TypeScript Execute (tsx): Enable Node.js to run TypeScript
-- [tsup][tsup-npm] - Bundle your TypeScript library with no config, powered by esbuild
-- [@types/node][@types/node-npm] - type definitions for node
-
-### 📄 Files
-
-- `.gitignore` - Ignore folders like node_modules
-- `.env` - Enviroment variables
-- `tsconfig.json` - Typescript configure Options
-
-### ⚡ Scripts
-
-- `npm run dist`: Compiles TypeScript files to JavaScript in the dist directory.
-- `npm run start:dev`: Runs the server in development mode with environment variables loaded from the .env file.
-- `npm run start:watch`: Runs the server in development mode with support for automatic reload on file changes.
-- `npm run start:dist`: Compiles the project and runs the compiled version from the dist directory.
-
-# 👨‍💻 How To Use
-
-click in **[Use this template]** OR
-
-To clone and run this application, you'll need [Git](https://git-scm.com), [Node.js v20+](https://nodejs.org/en/) + [NPM v10+](https://nodejs.org/en/) installed on your computer. From your command line:
-
+### 1. Clone o repositório
 ```bash
-# Clone this repository
-$ git clone https://github.com/felipeAguiarCode/node-blue-boilerplate
-
-# Go into the repository
-$ cd node-blue-boilerplate
-
-# Install dependencies
-$ npm install
+git clone https://github.com/barbaranunesprogrammer/formula1.git
+cd formula1
 ```
 
-## Author
+### 2. Instale as dependências
+```bash
+npm install
+```
 
-| [<img src="https://avatars3.githubusercontent.com/u/37452836?s=96&v=4"><br><sub>Felipe Aguiar</sub>](https://github.com/felipeAguiarCode) |
-| :---------------------------------------------------------------------------------------------------------------------------------------: |
-|                                            [Linkedin](www.linkedin.com/in/felipe-aguiar-exe/)                                             |
+### 3. Configure as variáveis de ambiente
+Crie um arquivo `.env` na raiz do projeto com o seguinte conteúdo:
+```ini
+PORT=3333
+```
 
-# Credits
+### 4. Inicie o servidor
+Para iniciar em modo de desenvolvimento:
+```bash
+npm run dev
+```
 
-icons by [Pino Lamanna][dribble-icon]
+Ou, para rodar a versão de produção (após compilação):
+```bash
+npm run build
+npm start
+```
 
-[typescript]: https://www.typescriptlang.org/
-[typescript-5-4]: https://www.typescriptlang.org/
-[ts-badge]: https://img.shields.io/badge/TypeScript-5.4-blue.svg
-[nodejs-badge]: https://img.shields.io/badge/Node.js->=%2020.00-blue.svg
-[nodejs]: https://nodejs.org/
-[dribble-icon]: https://dribbble.com/Schakalwal
-[typescript-npm]: https://www.npmjs.com/package/typescript
-[tsx-npm]: https://www.npmjs.com/package/tsx
-[tsup-npm]: https://www.npmjs.com/package/tsup
-[@types/node-npm]: https://www.npmjs.com/package/@types/node
+---
+
+## 📌 Endpoints Disponíveis
+
+- `GET /teams` — Lista todas as equipes.
+- `GET /drivers` — Lista todos os pilotos.
+- `GET /drivers/:id` — Busca um piloto específico pelo ID.
+
+---
+
+## 📁 Estrutura do Projeto
+```
+src/
+├── controller/
+│   └── controllers.ts       # Rotas da aplicação
+├── repositories/
+│   └── repositories.ts      # Dados simulados
+├── server.ts                # Configuração principal do servidor
+.env                         # Configurações de ambiente
+```
+
+---
+
+## 🛡️ Licença
+Este projeto está disponível gratuitamente para fins pessoais e educacionais.
+
+---
+
+🙏 Créditos ao Boilerplate
+Este projeto foi iniciado com base no repositório:
+
+**node-blue-boilerplate** de **Felipe Aguiar**.
+
+---
+
+## 👩‍💻 Autora
+Desenvolvido por **Barbara Nunes**
+- **GitHub**: @barbaranunesprogrammer

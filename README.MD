@@ -94,10 +94,12 @@ Este projeto está disponível gratuitamente para fins pessoais e educacionais.
 
 ---
 
-🙏 Créditos ao Boilerplate
+ 🙏 Créditos ao Boilerplate
+
 Este projeto foi iniciado com base no repositório:
 
-**node-blue-boilerplate** de **Felipe Aguiar**.
+[**node-blue-boilerplate** de **Felipe Aguiar**](https://github.com/felipeAguiarCode/node-blue-boilerplate)
+
 
 ---
 
